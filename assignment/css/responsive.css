@@ -1,0 +1,120 @@
+@media screen and (max-width:1200px){
+    
+}
+@media screen and (max-width:992px){
+.hero-content h1 {
+    font-size: 27px;
+}
+.hero-img img {
+    max-width: 192px;
+}
+.hero-content p {
+    color: #4E4E4E;
+    font-size: 11px;
+}
+.hero-content h4 {
+    color: #FF1296;
+    font-size: 23px;
+    font-weight: 600;
+}
+.btn {
+    padding: 10px 13px;
+}
+.shoe-card{
+    flex-direction: column;
+    width: 100%;
+    gap: 50px;
+
+}
+.shoe-box{
+    width: 100%;
+}
+.shoe-section .shoe-content h3 {
+    font-size: 22px;
+}
+.shoe-section .shoe-content p{
+    font-size: 14px;
+}
+.shoe-content h4 {
+    font-size: 22px;
+}
+.shoe-section img {
+    width: 232px;
+}
+.button {
+    padding: 13px 13px;
+}
+.newsletter{
+    padding: 73px;
+}
+
+
+}
+
+
+
+
+
+
+@media screen and (max-width:640px){
+.logo img {
+    width: 70px;
+}
+.menu img {
+    width: 29px;
+}
+#hero-section{
+    flex-direction: column;
+}
+.hero-content{
+    text-align: center;
+}
+    .hero-content h1 {
+        font-size: 39px;
+    }
+        .hero-content p {
+        color: #4E4E4E;
+        font-size: 14px;
+    }
+        .hero-content h4 {
+        color: #FF1296;
+        font-size: 27px;
+        font-weight: 600;
+    }
+        .btn {
+        padding: 14px 18px;
+    }
+        .hero-img img {
+        max-width: 288px;
+    }
+
+    .newsletter-content h3 {
+    margin-bottom: 7px;
+    font-size: 14px;
+    font-weight: 700;
+}
+.newsletter-content p {
+    color: #707070;
+    font-size: 10px;
+}
+    .newsletter {
+        padding:64px 39px;
+        align-items: center;
+    }
+    .input input{
+    width: 100%;
+   
+    border-radius: 6px;
+}
+.color{
+  border-radius: 6px;
+    width: 100px;
+    
+}
+.input{
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 0 15px;
+}
+}
